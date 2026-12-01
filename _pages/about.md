@@ -50,11 +50,11 @@ redirect_from:
 
   <section class="home-stats" aria-label="Research highlights">
     <div class="home-stat">
-      <strong>8</strong>
-      <span>peer-reviewed publications</span>
+      <strong>11</strong>
+      <span>peer-reviewed journal publications</span>
     </div>
     <div class="home-stat">
-      <strong>2025</strong>
+      <strong>2026</strong>
       <span>latest work in Computers and Electronics in Agriculture</span>
     </div>
     <div class="home-stat">
@@ -108,42 +108,42 @@ redirect_from:
     </div>
 
     <article class="featured-paper">
-      <div class="featured-paper__label">Latest paper · 2025</div>
+      <div class="featured-paper__label">Latest paper · 2026</div>
       <div class="featured-paper__content">
-        <h3>A high-precision spatial and spectral imaging solution for corn nitrogen prediction</h3>
+        <h3>Hyperspectral leaf-image mining for phosphorus deficiency symptom differentiation in corn</h3>
         <p>
-          Combining leaf-level hyperspectral imaging with deep learning to
-          predict corn nitrogen status during early vegetative growth.
+          Extracting leaf-level spatial and spectral features to distinguish
+          phosphorus deficiency symptoms in young corn plants.
         </p>
         <div class="featured-paper__meta">
           <span>Computers and Electronics in Agriculture</span>
-          <a href="https://www.sciencedirect.com/science/article/pii/S0168169925000468">Read paper <span aria-hidden="true">↗</span></a>
+          <a href="https://doi.org/10.1016/j.compag.2025.111245">Read paper <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </article>
 
     <div class="paper-list">
-      <a class="paper-item" href="/publication/2023-07-28-paper-title-number-1">
-        <span class="paper-item__year">2023</span>
+      <a class="paper-item" href="/publication/2025-03-01-paper-title-number-8">
+        <span class="paper-item__year">2025</span>
         <span class="paper-item__body">
-          <strong>Concise cascade methods for transgenic rice seed discrimination</strong>
-          <small>Plant Phenomics</small>
+          <strong>Spatial and spectral imaging for corn nitrogen content prediction</strong>
+          <small>Computers and Electronics in Agriculture</small>
         </span>
         <span class="paper-item__arrow" aria-hidden="true">→</span>
       </a>
-      <a class="paper-item" href="/publication/2023-06-11-paper-title-number-2">
-        <span class="paper-item__year">2023</span>
+      <a class="paper-item" href="/publication/2024-12-01-paper-title-number-9">
+        <span class="paper-item__year">2024</span>
         <span class="paper-item__body">
-          <strong>Hyperspectral diurnal variation calibration for corn phenotyping</strong>
-          <small>Remote Sensing</small>
+          <strong>Spatial-spectral feature mining in hyperspectral corn leaf venation</strong>
+          <small>Computers and Electronics in Agriculture</small>
         </span>
         <span class="paper-item__arrow" aria-hidden="true">→</span>
       </a>
-      <a class="paper-item" href="/publication/2022-12-01-paper-title-number-3">
-        <span class="paper-item__year">2022</span>
+      <a class="paper-item" href="/publication/2023-12-01-paper-title-number-10">
+        <span class="paper-item__year">2023</span>
         <span class="paper-item__body">
-          <strong>Rice bacterial blight resistant cultivar selection with deep learning</strong>
-          <small>Plant Methods</small>
+          <strong>Spectral leaf-image analysis for Dutch elm disease screening</strong>
+          <small>Artificial Intelligence in Agriculture</small>
         </span>
         <span class="paper-item__arrow" aria-hidden="true">→</span>
       </a>
