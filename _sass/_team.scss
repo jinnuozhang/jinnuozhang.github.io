@@ -127,47 +127,36 @@
   justify-content: center;
 }
 
-.team-orbit {
-  position: absolute;
-  border: 1px solid rgba(201, 235, 214, 0.26);
-  border-radius: 50%;
-}
-
-.team-orbit--outer {
-  width: 300px;
-  height: 300px;
-}
-
-.team-orbit--inner {
-  width: 210px;
-  height: 210px;
-  border-style: dashed;
-  transform: rotate(24deg);
-}
-
-.team-visual__core {
-  position: relative;
+.team-logo-frame {
   display: flex;
-  width: 112px;
-  height: 112px;
+  width: 250px;
+  max-width: 100%;
   align-items: center;
   justify-content: center;
-  border: 1px solid rgba(255, 255, 255, 0.45);
+  overflow: hidden;
+  padding: 1rem;
+  border: 8px solid rgba(255, 255, 255, 0.13);
   border-radius: 50%;
-  background: rgba(225, 247, 233, 0.13);
-  color: #c4e8d1;
-  font-size: 2.7rem;
-  box-shadow: 0 0 70px rgba(131, 209, 159, 0.22);
-  z-index: 2;
+  background: #f8fcf9;
+  box-shadow: 0 24px 60px rgba(7, 34, 27, 0.25);
+  transform: rotate(-2deg);
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+  }
 }
 
 .team-visual__tag {
   position: absolute;
-  bottom: 2rem;
+  bottom: 1.2rem;
   color: rgba(255, 255, 255, 0.45);
   font-size: 0.62rem;
   font-weight: 750;
-  letter-spacing: 0.15em;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
 }
 
 .team-block {
@@ -206,7 +195,7 @@
 
 .team-leader {
   display: grid;
-  grid-template-columns: 290px minmax(0, 1fr);
+  grid-template-columns: 210px minmax(0, 1fr);
   overflow: hidden;
   border: 1px solid #dce9e4;
   border-radius: 24px;
@@ -220,16 +209,23 @@
 
 .team-leader__photo {
   position: relative;
-  min-height: 330px;
+  width: 156px;
+  height: 196px;
+  min-height: 0;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
   background: #e2f0e7;
+  align-self: center;
+  justify-self: center;
 
   img {
     display: block;
     width: 100%;
     height: 100%;
-    min-height: 330px;
+    min-height: 0;
     object-fit: cover;
-    object-position: center 18%;
+    object-position: center 16%;
   }
 
   span {
@@ -486,16 +482,6 @@
     min-height: 280px;
   }
 
-  .team-orbit--outer {
-    width: 250px;
-    height: 250px;
-  }
-
-  .team-orbit--inner {
-    width: 175px;
-    height: 175px;
-  }
-
   .team-section-heading {
     align-items: flex-start;
     flex-direction: column;
@@ -536,6 +522,36 @@
 
   .team-leader__photo,
   .team-leader__photo img {
-    min-height: 300px;
+    min-height: 0;
+  }
+
+  .team-leader__photo {
+    width: 148px;
+    height: 148px;
+    min-height: 0;
+    margin: 1.3rem auto 0;
+    border-radius: 24px;
+  }
+
+  .team-leader__photo img {
+    height: 148px;
+    min-height: 0;
+  }
+
+  .team-leader__photo span {
+    display: none;
+  }
+
+  .team-leader__content {
+    padding: 1.2rem 1.4rem 1.7rem;
+    text-align: center;
+  }
+
+  .team-leader__content h3 {
+    font-size: 1.75rem;
+  }
+
+  .team-leader__links {
+    justify-content: center;
   }
 }
