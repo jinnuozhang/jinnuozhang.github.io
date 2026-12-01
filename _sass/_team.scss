@@ -309,16 +309,16 @@
 }
 
 .team-leader--compact {
-  grid-template-columns: 52px minmax(0, 1fr) auto;
+  grid-template-columns: 80px minmax(0, 1fr) auto;
   gap: 0.9rem;
   padding: 0.7rem 1rem;
   border-radius: 15px;
   box-shadow: none;
 
   .team-leader__photo {
-    width: 52px;
-    height: 72px;
-    border-radius: 10px;
+    width: 80px;
+    height: 112px;
+    border-radius: 12px;
   }
 
   .team-leader__photo img {
@@ -361,12 +361,12 @@
   }
 
   @include breakpoint(max-width $medium-wide) {
-    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-columns: 72px minmax(0, 1fr);
 
     .team-leader__photo {
-      width: 48px;
-      height: 66px;
-      border-radius: 9px;
+      width: 72px;
+      height: 101px;
+      border-radius: 11px;
     }
 
     .team-leader__links {
@@ -627,14 +627,14 @@
   }
 
   .team-leader--compact {
-    grid-template-columns: 48px minmax(0, 1fr);
+    grid-template-columns: 72px minmax(0, 1fr);
     gap: 0.7rem;
     padding: 0.7rem;
 
     .team-leader__photo {
-      width: 48px;
-      height: 66px;
-      border-radius: 9px;
+      width: 72px;
+      height: 101px;
+      border-radius: 11px;
     }
 
     .team-leader__content h3 {
