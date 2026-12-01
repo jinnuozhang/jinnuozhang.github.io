@@ -10,7 +10,8 @@
  *
 */
 
-@import "vendor/breakpoint/breakpoint"; // media query mixins
+// Media query mixins
+@import "vendor/breakpoint/breakpoint";
 @import "variables";
 @import "mixins";
 @import "vendor/susy/susy";
@@ -40,3 +41,4 @@
 @import "vendor/magnific-popup/magnific-popup";
 @import "print";
 @import "team";
+@import "home";

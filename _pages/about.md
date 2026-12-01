@@ -1,38 +1,164 @@
 ---
+layout: splash
 permalink: /
-title: "About me"
-excerpt: "About me"
-author_profile: true
-redirect_from: 
+title: "Jinnuo Zhang"
+excerpt: "Smart agriculture, plant phenotyping, and spatial-spectral AI."
+author_profile: false
+redirect_from:
   - /about/
   - /about.html
 ---
 
-Hello there, welcome to my personal website! My name is Jinnuo Zhang. I have officially finished my postdoctoral reaseach in [ABE Plant Sensor Lab](https://engineering.purdue.edu/ABEPlantSensorLab) at Purdue University. It was a wonderful experience and I learned a lot. I am currently working as a associate professor in college of Agronomy at [Shandong Agricultural University](https://english.sdau.edu.cn/). Now, my research focus on the study of smart agriculture and relevant technology development. I am so grateful for the opportunity to continue work in this field. In the next step, I am going to build my own research team and working on developing methods to precisely manage the crop nutirent supply. If my research goal meets your interest, please feel free to reach out. I'd love to hear from you!
+<div class="home-page">
+  <section class="home-hero" aria-labelledby="home-title">
+    <div class="home-hero__copy">
+      <p class="home-eyebrow">Smart Agriculture · Plant Phenotyping · AI</p>
+      <h1 id="home-title">Jinnuo Zhang</h1>
+      <p class="home-hero__role">Associate Professor, College of Agronomy</p>
+      <p class="home-hero__institution">Shandong Agricultural University</p>
+      <p class="home-hero__lead">
+        I develop intelligent sensing and machine-learning methods that turn
+        plant-level signals into practical decisions for crop nutrition,
+        phenotyping, and precision agriculture.
+      </p>
+      <div class="home-actions">
+        <a class="home-button home-button--primary" href="/publications/">Explore publications</a>
+        <a class="home-button home-button--secondary" href="/cv/">View academic CV</a>
+      </div>
+      <div class="home-social" aria-label="Academic profiles">
+        <a href="mailto:jnzhang@sdau.edu.cn" title="Email"><i class="fas fa-envelope" aria-hidden="true"></i><span>Email</span></a>
+        <a href="https://scholar.google.com.hk/citations?user=gvtK77UAAAAJ&amp;hl=en" title="Google Scholar"><i class="fas fa-graduation-cap" aria-hidden="true"></i><span>Scholar</span></a>
+        <a href="https://orcid.org/0000-0003-1435-5702" title="ORCID"><i class="ai ai-orcid" aria-hidden="true"></i><span>ORCID</span></a>
+        <a href="https://github.com/jinnuozhang" title="GitHub"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></a>
+      </div>
+    </div>
 
-For more info
-------
-You can find my recent [pulications](https://jinnuozhang.github.io/publications/) and [CV](https://jinnuozhang.github.io/cv/) online. If you would like more information about my scientific research, you can use the links on the left to contact me. Thank you!
+    <div class="home-hero__visual">
+      <div class="home-portrait-frame">
+        <div class="home-portrait-accent" aria-hidden="true"></div>
+        <img src="/images/profile.png" alt="Portrait of Jinnuo Zhang">
+      </div>
+      <div class="home-signal-card" aria-hidden="true">
+        <span class="home-signal-card__label">Research signal</span>
+        <div class="home-signal-card__line">
+          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <span class="home-signal-card__caption">From spectra to decisions</span>
+      </div>
+    </div>
+  </section>
 
+  <section class="home-stats" aria-label="Research highlights">
+    <div class="home-stat">
+      <strong>8</strong>
+      <span>peer-reviewed publications</span>
+    </div>
+    <div class="home-stat">
+      <strong>2025</strong>
+      <span>latest work in Computers and Electronics in Agriculture</span>
+    </div>
+    <div class="home-stat">
+      <strong>2</strong>
+      <span>national and provincial research projects led</span>
+    </div>
+  </section>
 
-<!-- <img align="center" alt="GIF" src="https://github.com/jinnuozhang/jinnuozhang/blob/main/Batman.gif?raw=true" width="400"/> -->
+  <section class="home-section" aria-labelledby="research-title">
+    <div class="home-section__heading">
+      <p class="home-kicker">Research</p>
+      <h2 id="research-title">From field signals to better crop decisions</h2>
+      <p>
+        My work connects non-destructive sensing, robust data analysis, and
+        agronomic knowledge to make crop monitoring more precise and scalable.
+      </p>
+    </div>
 
+    <div class="research-grid">
+      <article class="research-card">
+        <span class="research-card__number">01</span>
+        <div class="research-card__icon"><i class="fas fa-leaf" aria-hidden="true"></i></div>
+        <h3>Plant phenotyping</h3>
+        <p>High-throughput measurement of seed quality, disease resistance, crop vigor, and plant traits.</p>
+        <a href="/publications/">Related papers <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="research-card">
+        <span class="research-card__number">02</span>
+        <div class="research-card__icon"><i class="fas fa-wave-square" aria-hidden="true"></i></div>
+        <h3>Spatial-spectral sensing</h3>
+        <p>Hyperspectral, multispectral, terahertz, and spatial imaging for rapid, non-destructive assessment.</p>
+        <a href="/publications/">Related papers <span aria-hidden="true">→</span></a>
+      </article>
+      <article class="research-card">
+        <span class="research-card__number">03</span>
+        <div class="research-card__icon"><i class="fas fa-seedling" aria-hidden="true"></i></div>
+        <h3>Precision crop management</h3>
+        <p>Deep learning and decision support for nitrogen diagnosis, crop nutrition, and field management.</p>
+        <a href="/publications/">Related papers <span aria-hidden="true">→</span></a>
+      </article>
+    </div>
+  </section>
 
-Contact me
-------
-<form
-  action="https://formspree.io/f/mjvqrlyy"
-  method="POST"
->
-  <label>
-    Your email:
-    <input type="email" name="email">
-  </label>
-  <label>
-    Your message:
-    <textarea name="message"></textarea>
-  </label>
-  <!-- your other form fields go here -->
-  <button type="submit">Send</button>
-</form>
+  <section class="home-section home-section--publications" aria-labelledby="work-title">
+    <div class="home-section__heading home-section__heading--row">
+      <div>
+        <p class="home-kicker">Selected work</p>
+        <h2 id="work-title">Recent publications</h2>
+      </div>
+      <a class="home-text-link" href="/publications/">All publications <span aria-hidden="true">→</span></a>
+    </div>
 
+    <article class="featured-paper">
+      <div class="featured-paper__label">Latest paper · 2025</div>
+      <div class="featured-paper__content">
+        <h3>A high-precision spatial and spectral imaging solution for corn nitrogen prediction</h3>
+        <p>
+          Combining leaf-level hyperspectral imaging with deep learning to
+          predict corn nitrogen status during early vegetative growth.
+        </p>
+        <div class="featured-paper__meta">
+          <span>Computers and Electronics in Agriculture</span>
+          <a href="https://www.sciencedirect.com/science/article/pii/S0168169925000468">Read paper <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </article>
+
+    <div class="paper-list">
+      <a class="paper-item" href="/publication/2023-07-28-paper-title-number-1">
+        <span class="paper-item__year">2023</span>
+        <span class="paper-item__body">
+          <strong>Concise cascade methods for transgenic rice seed discrimination</strong>
+          <small>Plant Phenomics</small>
+        </span>
+        <span class="paper-item__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="paper-item" href="/publication/2023-06-11-paper-title-number-2">
+        <span class="paper-item__year">2023</span>
+        <span class="paper-item__body">
+          <strong>Hyperspectral diurnal variation calibration for corn phenotyping</strong>
+          <small>Remote Sensing</small>
+        </span>
+        <span class="paper-item__arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="paper-item" href="/publication/2022-12-01-paper-title-number-3">
+        <span class="paper-item__year">2022</span>
+        <span class="paper-item__body">
+          <strong>Rice bacterial blight resistant cultivar selection with deep learning</strong>
+          <small>Plant Methods</small>
+        </span>
+        <span class="paper-item__arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="home-contact" aria-labelledby="contact-title">
+    <div>
+      <p class="home-kicker">Collaborate</p>
+      <h2 id="contact-title">Interested in smart agriculture research?</h2>
+      <p>I welcome conversations on plant sensing, agricultural AI, and interdisciplinary collaboration.</p>
+    </div>
+    <div class="home-contact__actions">
+      <a class="home-button home-button--light" href="mailto:jnzhang@sdau.edu.cn">Get in touch</a>
+      <a class="home-contact__email" href="mailto:jnzhang@sdau.edu.cn">jnzhang@sdau.edu.cn</a>
+    </div>
+  </section>
+</div>
