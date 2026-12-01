@@ -308,6 +308,70 @@
   }
 }
 
+.team-leader--compact {
+  grid-template-columns: 92px minmax(0, 1fr) auto;
+  gap: 1.2rem;
+  padding: 1rem 1.3rem;
+  border-radius: 18px;
+  box-shadow: none;
+
+  .team-leader__photo {
+    width: 88px;
+    height: 88px;
+    border-radius: 50%;
+  }
+
+  .team-leader__content {
+    padding: 0;
+  }
+
+  .team-leader__content h3 {
+    margin-bottom: 0.2rem;
+    font-size: 1.35rem;
+
+    small {
+      display: inline;
+      margin-left: 0.35rem;
+      font-size: 0.65rem;
+    }
+  }
+
+  .team-leader__title {
+    margin-bottom: 0.32rem;
+    font-size: 0.62rem;
+  }
+
+  .team-leader__department {
+    margin-bottom: 0;
+    font-size: 0.76rem;
+  }
+
+  .team-leader__links {
+    flex-wrap: nowrap;
+    justify-content: flex-end;
+
+    a {
+      font-size: 0.72rem;
+    }
+  }
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: 84px minmax(0, 1fr);
+
+    .team-leader__photo {
+      width: 80px;
+      height: 80px;
+    }
+
+    .team-leader__links {
+      grid-column: 1 / -1;
+      justify-content: flex-start;
+      padding-top: 0.8rem;
+      border-top: 1px solid #e4ede9;
+    }
+  }
+}
+
 .team-members-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -320,6 +384,24 @@
   @include breakpoint(max-width $small) {
     grid-template-columns: 1fr;
   }
+}
+
+.team-undergraduate-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.team-member-card--undergraduate {
+  background: #f6faf7;
 }
 
 .team-member-card {
@@ -520,38 +602,23 @@
     }
   }
 
-  .team-leader__photo,
-  .team-leader__photo img {
-    min-height: 0;
-  }
+  .team-leader--compact {
+    grid-template-columns: 76px minmax(0, 1fr);
+    gap: 0.9rem;
+    padding: 0.9rem;
 
-  .team-leader__photo {
-    width: 148px;
-    height: 148px;
-    min-height: 0;
-    margin: 1.3rem auto 0;
-    border-radius: 24px;
-  }
+    .team-leader__photo {
+      width: 72px;
+      height: 72px;
+    }
 
-  .team-leader__photo img {
-    height: 148px;
-    min-height: 0;
-  }
+    .team-leader__content h3 {
+      font-size: 1.18rem;
 
-  .team-leader__photo span {
-    display: none;
-  }
-
-  .team-leader__content {
-    padding: 1.2rem 1.4rem 1.7rem;
-    text-align: center;
-  }
-
-  .team-leader__content h3 {
-    font-size: 1.75rem;
-  }
-
-  .team-leader__links {
-    justify-content: center;
+      small {
+        display: block;
+        margin-left: 0;
+      }
+    }
   }
 }

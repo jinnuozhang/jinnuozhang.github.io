@@ -5,7 +5,8 @@ permalink: /team/
 author_profile: false
 ---
 
-{% assign member_count = site.data.team.members | size %}
+{% assign graduate_count = site.data.team.graduate_students | size %}
+{% assign undergraduate_count = site.data.team.undergraduate_students | size %}
 
 <div class="team-page">
   <section class="team-intro" aria-labelledby="team-title">
@@ -18,12 +19,12 @@ author_profile: false
       </p>
       <div class="team-overview" aria-label="团队概览">
         <div class="team-overview__item">
-          <strong>1</strong>
-          <span>团队负责人</span>
+          <strong>{{ graduate_count }}</strong>
+          <span>硕士研究生</span>
         </div>
         <div class="team-overview__item">
-          <strong>{{ member_count }}</strong>
-          <span>在读硕士生</span>
+          <strong>{{ undergraduate_count }}</strong>
+          <span>本科生</span>
         </div>
         <div class="team-overview__item">
           <strong>2024–2026</strong>
@@ -40,44 +41,41 @@ author_profile: false
     </div>
   </section>
 
-  <section class="team-block" aria-labelledby="leader-title">
+  <section class="team-block team-block--leader" aria-labelledby="leader-title">
     <div class="team-section-heading">
       <div>
         <p class="team-kicker">Team leader</p>
-        <h2 id="leader-title">团队负责人</h2>
+        <h2 id="leader-title">负责人</h2>
       </div>
-      <span class="team-section-heading__aside">Associate Professor</span>
     </div>
 
-    <article class="team-leader">
+    <article class="team-leader team-leader--compact">
       <div class="team-leader__photo">
         <img src="{{ site.data.team.leader.avatar }}" alt="{{ site.data.team.leader.name }}">
-        <span>Team leader</span>
       </div>
       <div class="team-leader__content">
-        <p class="team-leader__title">{{ site.data.team.leader.position }}</p>
+        <p class="team-leader__title">Team leader</p>
         <h3>{{ site.data.team.leader.name }} <small>{{ site.data.team.leader.name_en }}</small></h3>
-        <p class="team-leader__department">{{ site.data.team.leader.department }}</p>
-        <p class="team-leader__bio">{{ site.data.team.leader.bio }}</p>
-        <div class="team-leader__links">
-          <a href="mailto:{{ site.data.team.leader.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> {{ site.data.team.leader.email }}</a>
-          <a href="{{ '/' | relative_url }}">个人主页 <span aria-hidden="true">→</span></a>
-        </div>
+        <p class="team-leader__department">{{ site.data.team.leader.position }} · {{ site.data.team.leader.department }}</p>
+      </div>
+      <div class="team-leader__links">
+        <a href="mailto:{{ site.data.team.leader.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
+        <a href="{{ '/' | relative_url }}">个人主页 <span aria-hidden="true">→</span></a>
       </div>
     </article>
   </section>
 
-  <section class="team-block" aria-labelledby="members-title">
+  <section class="team-block" aria-labelledby="graduate-title">
     <div class="team-section-heading">
       <div>
-        <p class="team-kicker">Current members</p>
-        <h2 id="members-title">团队成员</h2>
+        <p class="team-kicker">Graduate students</p>
+        <h2 id="graduate-title">研究生</h2>
       </div>
-      <span class="team-section-heading__aside">{{ member_count }} graduate researchers</span>
+      <span class="team-section-heading__aside">{{ graduate_count }} members</span>
     </div>
 
-    <div class="team-members-grid">
-      {% for member in site.data.team.members %}
+    <div class="team-members-grid team-members-grid--graduate">
+      {% for member in site.data.team.graduate_students %}
         <article class="team-member-card">
           <div class="team-member-card__top">
             <div class="team-member-avatar" aria-hidden="true">{{ member.initials }}</div>
@@ -85,6 +83,32 @@ author_profile: false
           </div>
           <h3>{{ member.name }}</h3>
           <p>{{ member.position }}</p>
+          <span class="team-member-status">在读</span>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  <section class="team-block team-block--undergraduate" aria-labelledby="undergraduate-title">
+    <div class="team-section-heading">
+      <div>
+        <p class="team-kicker">Undergraduate student</p>
+        <h2 id="undergraduate-title">本科生</h2>
+      </div>
+      <span class="team-section-heading__aside">{{ undergraduate_count }} member</span>
+    </div>
+
+    <div class="team-undergraduate-grid">
+      {% for member in site.data.team.undergraduate_students %}
+        <article class="team-member-card team-member-card--undergraduate">
+          <div class="team-member-card__top">
+            <div class="team-member-avatar" aria-hidden="true">{{ member.initials }}</div>
+            <span class="team-cohort">{{ member.year }}级</span>
+          </div>
+          <div>
+            <h3>{{ member.name }}</h3>
+            <p>{{ member.position }}</p>
+          </div>
           <span class="team-member-status">在读</span>
         </article>
       {% endfor %}

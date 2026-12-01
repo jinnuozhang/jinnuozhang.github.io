@@ -5,9 +5,8 @@ leader:
   department: "山东农业大学农学院"
   email: "jnzhang@sdau.edu.cn"
   avatar: "/images/profile.png"
-  bio: "围绕植物表型、高光谱与多源传感、机器学习和精准农业开展研究，重点关注作物营养诊断与智能感知方法。"
 
-members:
+graduate_students:
   - name: "丁文浩"
     position: "硕士研究生"
     year: "2024"
@@ -32,3 +31,9 @@ members:
     position: "硕士研究生"
     year: "2026"
     initials: "陈"
+
+undergraduate_students:
+  - name: "逯一鸣"
+    position: "智慧农业本科生"
+    year: "2024"
+    initials: "逯"

@@ -1,0 +1,393 @@
+/* ==========================================================================
+   CURRICULUM VITAE
+   ========================================================================== */
+
+.cv-page {
+  max-width: 1120px;
+  margin: 0 auto;
+  color: #2d443e;
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin-top: 0;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.cv-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 3rem;
+  overflow: hidden;
+  padding: 3.8rem 3.5rem;
+  border-radius: 26px;
+  background:
+    radial-gradient(circle at 87% 20%, rgba(127, 190, 151, 0.24), transparent 30%),
+    #173b34;
+
+  &::after {
+    position: absolute;
+    right: -75px;
+    bottom: -150px;
+    width: 310px;
+    height: 310px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    content: "";
+  }
+
+  @include breakpoint(max-width $medium-wide) {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 2.5rem 1.5rem;
+  }
+}
+
+.cv-hero__copy {
+  position: relative;
+  z-index: 1;
+
+  h1 {
+    margin-bottom: 0.85rem;
+    color: #fff;
+    font-size: clamp(2.8rem, 6vw, 5.2rem);
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    line-height: 0.96;
+  }
+
+  > p:last-child {
+    max-width: 650px;
+    margin-bottom: 0;
+    color: rgba(255, 255, 255, 0.7);
+    line-height: 1.75;
+  }
+}
+
+.cv-eyebrow,
+.cv-kicker {
+  margin-bottom: 0.72rem;
+  color: #a9d9bd;
+  font-size: 0.69rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cv-hero__links {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex: 0 0 auto;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+
+  a {
+    padding: 0.55rem 0.8rem;
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: 999px;
+    color: #d3eadc;
+    font-size: 0.72rem;
+    font-weight: 700;
+
+    &:hover {
+      color: #fff;
+      background: rgba(255, 255, 255, 0.08);
+    }
+  }
+}
+
+.cv-layout {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 4rem;
+  margin-top: 4.6rem;
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: 1fr;
+    gap: 3.5rem;
+  }
+}
+
+.cv-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.cv-side-card {
+  padding: 1.45rem;
+  border: 1px solid #dfeae5;
+  border-radius: 17px;
+  background: #f8fbf9;
+
+  .cv-kicker {
+    margin-bottom: 0.6rem;
+    color: #25755f;
+  }
+
+  h2 {
+    margin-bottom: 0.55rem;
+    padding: 0;
+    color: #173b34;
+    font-size: 1.12rem;
+    font-weight: 800;
+    border: 0;
+  }
+}
+
+.cv-side-card__place {
+  margin-bottom: 0.65rem;
+  color: #596e67;
+  font-size: 0.82rem;
+  line-height: 1.55;
+}
+
+.cv-side-card__meta {
+  margin-bottom: 0;
+  color: #91a29c;
+  font-size: 0.68rem;
+}
+
+.cv-interests {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.42rem;
+
+  span {
+    padding: 0.38rem 0.56rem;
+    border-radius: 999px;
+    background: #e7f2eb;
+    color: #376b5e;
+    font-size: 0.67rem;
+  }
+}
+
+.cv-education-item {
+  display: grid;
+  grid-template-columns: 42px 1fr;
+  gap: 0.1rem 0.6rem;
+  padding: 0.7rem 0;
+
+  & + & {
+    border-top: 1px solid #e5eeea;
+  }
+
+  strong {
+    grid-row: span 2;
+    color: #1f755f;
+    font-size: 0.78rem;
+  }
+
+  span {
+    color: #435c55;
+    font-size: 0.78rem;
+    line-height: 1.45;
+  }
+
+  small {
+    color: #8c9e98;
+    font-size: 0.66rem;
+  }
+}
+
+.cv-main {
+  min-width: 0;
+}
+
+.cv-section + .cv-section {
+  margin-top: 4rem;
+  padding-top: 3.5rem;
+  border-top: 1px solid #e2ebe7;
+}
+
+.cv-section__heading {
+  margin-bottom: 1.5rem;
+
+  .cv-kicker {
+    margin-bottom: 0.55rem;
+    color: #25755f;
+  }
+
+  h2 {
+    margin-bottom: 0;
+    padding: 0;
+    color: #173b34;
+    font-size: clamp(1.7rem, 3vw, 2.35rem);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    border: 0;
+  }
+
+  &--row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1rem;
+
+    > a {
+      color: #1d715e;
+      font-size: 0.75rem;
+      font-weight: 750;
+    }
+  }
+}
+
+.cv-timeline-item {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 1.5rem;
+  padding: 1.5rem 0;
+
+  & + & {
+    border-top: 1px solid #e4ede9;
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+
+  h3 {
+    margin-bottom: 0.25rem;
+    color: #1d3f36;
+    font-size: 1.1rem;
+  }
+
+  p,
+  li {
+    color: #687c76;
+    font-size: 0.82rem;
+    line-height: 1.65;
+  }
+
+  ul {
+    margin: 0.65rem 0;
+    padding-left: 1.1rem;
+  }
+}
+
+.cv-timeline-item__date {
+  color: #1f755f;
+  font-size: 0.7rem;
+  font-weight: 750;
+}
+
+.cv-timeline-item__place {
+  margin-bottom: 0.55rem;
+  color: #869891;
+  font-size: 0.72rem;
+}
+
+.cv-supervisor {
+  margin-bottom: 0;
+
+  a {
+    color: #1c715e;
+    font-weight: 700;
+  }
+}
+
+.cv-skill-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cv-skill-card {
+  padding: 1.2rem;
+  border: 1px solid #e1eae6;
+  border-radius: 15px;
+  background: #fbfdfc;
+
+  i {
+    margin-bottom: 0.9rem;
+    color: #23755f;
+  }
+
+  h3 {
+    margin-bottom: 0.45rem;
+    color: #1d4037;
+    font-size: 0.95rem;
+  }
+
+  p {
+    margin-bottom: 0;
+    color: #687c76;
+    font-size: 0.76rem;
+    line-height: 1.6;
+  }
+}
+
+.cv-publication-list {
+  border-top: 1px solid #e0eae6;
+}
+
+.cv-publication-item {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 0.2rem 0.9rem;
+  padding: 1rem 0.2rem;
+  border-bottom: 1px solid #e5eeea;
+  color: #26463d;
+
+  &:hover {
+    color: #176b57;
+    background: #f9fcfa;
+  }
+}
+
+.cv-publication-item__year {
+  grid-row: span 2;
+  color: #82968f;
+  font-size: 0.68rem;
+  font-weight: 750;
+}
+
+.cv-publication-item__title {
+  font-size: 0.84rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.cv-publication-item__venue {
+  color: #83958f;
+  font-size: 0.69rem;
+}
+
+@include breakpoint(max-width $medium-wide) {
+  .cv-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .cv-side-card:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .cv-hero {
+    border-radius: 18px;
+  }
+
+  .cv-sidebar {
+    display: flex;
+  }
+
+  .cv-section__heading--row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
