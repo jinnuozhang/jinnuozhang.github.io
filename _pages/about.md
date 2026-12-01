@@ -38,13 +38,6 @@ redirect_from:
         <div class="home-portrait-accent" aria-hidden="true"></div>
         <img src="/images/profile.png" alt="Portrait of Jinnuo Zhang">
       </div>
-      <div class="home-signal-card" aria-hidden="true">
-        <span class="home-signal-card__label">Research signal</span>
-        <div class="home-signal-card__line">
-          <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
-        </div>
-        <span class="home-signal-card__caption">From spectra to decisions</span>
-      </div>
     </div>
   </section>
 

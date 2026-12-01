@@ -1,180 +1,541 @@
-// _sass/_team.scss
-.team-container {
-  max-width: 1200px;
+/* ==========================================================================
+   RESEARCH TEAM
+   ========================================================================== */
+
+.team-page {
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 2rem;
+  color: #2d443e;
+
+  h1,
+  h2,
+  h3,
+  p {
+    margin-top: 0;
+  }
+
+  a {
+    text-decoration: none;
+  }
 }
 
-// 团队介绍部分
-.team-header {
-  display: flex;
-  align-items: center;
-  gap: 3rem;
+.team-intro {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(280px, 0.75fr);
+  gap: 4rem;
+  overflow: hidden;
+  padding: 4.5rem 4rem;
+  border-radius: 28px;
+  background:
+    radial-gradient(circle at 84% 24%, rgba(87, 160, 119, 0.3), transparent 25%),
+    linear-gradient(135deg, #163d34 0%, #1b4c40 58%, #225c4b 100%);
+  box-shadow: 0 24px 65px rgba(20, 61, 52, 0.16);
+
+  &::after {
+    position: absolute;
+    right: -90px;
+    bottom: -170px;
+    width: 360px;
+    height: 360px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    content: "";
+  }
+
+  @include breakpoint($medium) {
+    gap: 2.5rem;
+    padding: 3.5rem 2.5rem;
+  }
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: 1fr;
+    padding: 2.7rem 1.5rem 2rem;
+  }
+}
+
+.team-intro__copy {
+  position: relative;
+  z-index: 2;
+  align-self: center;
+
+  h1 {
+    margin-bottom: 1.3rem;
+    color: #fff;
+    font-size: clamp(2.7rem, 5.4vw, 5.2rem);
+    font-weight: 800;
+    letter-spacing: -0.06em;
+    line-height: 0.98;
+
+    span {
+      color: #b9dfc9;
+    }
+  }
+}
+
+.team-eyebrow,
+.team-kicker {
+  margin-bottom: 1rem;
+  color: #b5dec5;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.team-intro__lead {
+  max-width: 650px;
   margin-bottom: 2rem;
-
-  @media (max-width: 768px) {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .team-icon-section {
-    flex: 0 0 200px;
-
-    .team-icon {
-      width: 100%;
-      height: auto;
-    }
-  }
-
-  .team-intro {
-    flex: 1;
-
-    h2 {
-      color: #2c3e50;
-      margin-bottom: 1rem;
-    }
-
-    .team-description {
-      color: #34495e;
-      line-height: 1.8;
-    }
-  }
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 1rem;
+  line-height: 1.8;
 }
 
-// 分割线
-.divider {
-  height: 2px;
-  background: #ecf0f1;
-  margin: 2rem 0;
-}
-
-// 团队负责人部分
-.leader-section {
+.team-overview {
   display: flex;
-  gap: 3rem;
-  margin: 2rem 0;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
 
-  @media (max-width: 768px) {
-    flex-direction: column;
-    text-align: center;
+.team-overview__item {
+  display: flex;
+  min-width: 128px;
+  flex-direction: column;
+  gap: 0.18rem;
+  padding: 0.9rem 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 13px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+
+  strong {
+    color: #fff;
+    font-size: 1.16rem;
   }
 
-  .leader-avatar {
-    flex: 0 0 200px;
-
-    .avatar-img {
-      width: 100%;
-      height: auto;
-      border-radius: 8px;
-    }
-  }
-
-  .leader-info {
-    flex: 1;
-
-    h2 {
-      color: #2c3e50;
-      margin-bottom: 0.5rem;
-    }
-
-    .position {
-      color: #7f8c8d;
-      font-style: italic;
-      margin-bottom: 0.5rem;
-    }
-
-    .email {
-      margin-bottom: 1rem;
-
-      a {
-        color: #3498db;
-        text-decoration: none;
-
-        &:hover {
-          text-decoration: underline;
-        }
-      }
-    }
-
-    .bio {
-      color: #34495e;
-      line-height: 1.6;
-    }
+  span {
+    color: rgba(255, 255, 255, 0.55);
+    font-size: 0.68rem;
   }
 }
 
-// 团队成员部分
-.members-section {
-  margin-top: 2rem;
+.team-intro__visual {
+  position: relative;
+  display: flex;
+  min-height: 330px;
+  align-items: center;
+  justify-content: center;
+}
+
+.team-orbit {
+  position: absolute;
+  border: 1px solid rgba(201, 235, 214, 0.26);
+  border-radius: 50%;
+}
+
+.team-orbit--outer {
+  width: 300px;
+  height: 300px;
+}
+
+.team-orbit--inner {
+  width: 210px;
+  height: 210px;
+  border-style: dashed;
+  transform: rotate(24deg);
+}
+
+.team-visual__core {
+  position: relative;
+  display: flex;
+  width: 112px;
+  height: 112px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+  background: rgba(225, 247, 233, 0.13);
+  color: #c4e8d1;
+  font-size: 2.7rem;
+  box-shadow: 0 0 70px rgba(131, 209, 159, 0.22);
+  z-index: 2;
+}
+
+.team-visual__tag {
+  position: absolute;
+  bottom: 2rem;
+  color: rgba(255, 255, 255, 0.45);
+  font-size: 0.62rem;
+  font-weight: 750;
+  letter-spacing: 0.15em;
+}
+
+.team-block {
+  margin-top: 5rem;
+}
+
+.team-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2rem;
+  margin-bottom: 1.6rem;
+
+  .team-kicker {
+    margin-bottom: 0.65rem;
+    color: #217460;
+  }
 
   h2 {
-    color: #2c3e50;
-    margin-bottom: 2rem;
-    text-align: center;
+    margin-bottom: 0;
+    padding: 0;
+    color: #173b34;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    border: 0;
+  }
+}
+
+.team-section-heading__aside {
+  padding-bottom: 0.4rem;
+  color: #789089;
+  font-size: 0.74rem;
+  font-weight: 650;
+}
+
+.team-leader {
+  display: grid;
+  grid-template-columns: 290px minmax(0, 1fr);
+  overflow: hidden;
+  border: 1px solid #dce9e4;
+  border-radius: 24px;
+  background: #f8fbf9;
+  box-shadow: 0 18px 50px rgba(27, 70, 58, 0.07);
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.team-leader__photo {
+  position: relative;
+  min-height: 330px;
+  background: #e2f0e7;
+
+  img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 330px;
+    object-fit: cover;
+    object-position: center 18%;
   }
 
-  .members-grid {
+  span {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    padding: 0.38rem 0.68rem;
+    border-radius: 999px;
+    background: rgba(22, 61, 52, 0.86);
+    color: #fff;
+    font-size: 0.62rem;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    backdrop-filter: blur(8px);
+  }
+}
+
+.team-leader__content {
+  align-self: center;
+  padding: 2.6rem 3rem;
+
+  @include breakpoint(max-width $small) {
+    padding: 1.6rem;
+  }
+
+  h3 {
+    margin-bottom: 0.35rem;
+    color: #173b34;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+
+    small {
+      display: block;
+      margin-top: 0.25rem;
+      color: #758b84;
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+    }
+  }
+}
+
+.team-leader__title {
+  margin-bottom: 0.8rem;
+  color: #23755f;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.team-leader__department {
+  margin-bottom: 1.2rem;
+  color: #536b64;
+  font-size: 0.92rem;
+}
+
+.team-leader__bio {
+  max-width: 680px;
+  margin-bottom: 1.6rem;
+  color: #637972;
+  line-height: 1.8;
+}
+
+.team-leader__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2rem;
+
+  a {
+    color: #1d725f;
+    font-size: 0.8rem;
+    font-weight: 700;
+
+    &:hover {
+      color: #123f35;
+    }
+  }
+}
+
+.team-members-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+
+  @include breakpoint(max-width $medium-wide) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  @include breakpoint(max-width $small) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.team-member-card {
+  position: relative;
+  min-height: 220px;
+  padding: 1.45rem;
+  overflow: hidden;
+  border: 1px solid #dfeae5;
+  border-radius: 19px;
+  background: #fbfdfc;
+  transition: transform 0.23s ease, box-shadow 0.23s ease, border-color 0.23s ease;
+
+  &::after {
+    position: absolute;
+    right: -35px;
+    bottom: -44px;
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    background: #edf7f1;
+    content: "";
+  }
+
+  &:hover {
+    border-color: #b7d3c8;
+    box-shadow: 0 16px 35px rgba(26, 70, 58, 0.08);
+    transform: translateY(-4px);
+  }
+
+  h3 {
+    position: relative;
+    margin-bottom: 0.3rem;
+    color: #173b34;
+    font-size: 1.28rem;
+    font-weight: 800;
+    z-index: 1;
+  }
+
+  > p {
+    position: relative;
+    margin-bottom: 1.2rem;
+    color: #738780;
+    font-size: 0.78rem;
+    z-index: 1;
+  }
+}
+
+.team-member-card__top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1.3rem;
+}
+
+.team-member-avatar {
+  display: flex;
+  width: 62px;
+  height: 62px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 18px;
+  background: #dcefe4;
+  color: #1d6b58;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+.team-member-card:nth-child(2n) .team-member-avatar {
+  background: #e0eee8;
+  color: #28685c;
+}
+
+.team-member-card:nth-child(3n) .team-member-avatar {
+  background: #e8eee0;
+  color: #526d3e;
+}
+
+.team-cohort {
+  padding: 0.34rem 0.58rem;
+  border-radius: 999px;
+  background: #f0f5f2;
+  color: #7a8e87;
+  font-size: 0.65rem;
+  font-weight: 750;
+}
+
+.team-member-status {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #2b7b64;
+  font-size: 0.68rem;
+  font-weight: 700;
+
+  &::before {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #62b88f;
+    content: "";
+  }
+}
+
+.team-contact {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  margin: 5rem 0 1rem;
+  padding: 2.8rem 3rem;
+  border-radius: 24px;
+  background: #e7f3eb;
+
+  @include breakpoint(max-width $medium-wide) {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 2rem 1.5rem;
+  }
+
+  .team-kicker {
+    margin-bottom: 0.65rem;
+    color: #23755f;
+  }
+
+  h2 {
+    margin-bottom: 0.65rem;
+    padding: 0;
+    color: #173b34;
+    font-size: clamp(1.8rem, 3vw, 2.6rem);
+    border: 0;
+  }
+
+  p:last-child {
+    max-width: 680px;
+    margin-bottom: 0;
+    color: #62766f;
+  }
+}
+
+.team-contact__button {
+  flex: 0 0 auto;
+  padding: 0.78rem 1.3rem;
+  border-radius: 999px;
+  background: #173b34;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 750;
+  box-shadow: 0 10px 24px rgba(23, 59, 52, 0.12);
+
+  &:hover {
+    color: #fff;
+    background: #205b4e;
+  }
+}
+
+@include breakpoint(max-width $medium-wide) {
+  .team-intro__visual {
+    min-height: 280px;
+  }
+
+  .team-orbit--outer {
+    width: 250px;
+    height: 250px;
+  }
+
+  .team-orbit--inner {
+    width: 175px;
+    height: 175px;
+  }
+
+  .team-section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 0.4rem;
+  }
+
+  .team-block {
+    margin-top: 4rem;
+  }
+}
+
+@include breakpoint(max-width $small) {
+  .team-intro {
+    border-radius: 18px;
+  }
+
+  .team-intro__copy h1 {
+    font-size: 2.7rem;
+  }
+
+  .team-overview {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 2rem;
+    grid-template-columns: repeat(3, 1fr);
   }
 
-  .member-card {
-    display: flex;
-    gap: 1.5rem;
-    background: #fff;
-    padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  .team-overview__item {
+    min-width: 0;
+    padding: 0.75rem;
 
-    @media (max-width: 768px) {
-      flex-direction: column;
-      text-align: center;
+    strong {
+      font-size: 0.95rem;
     }
 
-    .member-avatar {
-      flex: 0 0 100px;
-
-      .avatar-img {
-        width: 100%;
-        height: auto;
-        border-radius: 50%;
-      }
+    span {
+      font-size: 0.6rem;
     }
+  }
 
-    .member-info {
-      flex: 1;
-
-      h3 {
-        color: #2c3e50;
-        margin-bottom: 0.5rem;
-      }
-
-      .position {
-        color: #7f8c8d;
-        font-style: italic;
-        margin-bottom: 0.5rem;
-      }
-
-      .email {
-        margin-bottom: 1rem;
-
-        a {
-          color: #3498db;
-          text-decoration: none;
-          font-size: 0.9rem;
-
-          &:hover {
-            text-decoration: underline;
-          }
-        }
-      }
-
-      .bio {
-        color: #34495e;
-        font-size: 0.9rem;
-        line-height: 1.5;
-      }
-    }
+  .team-leader__photo,
+  .team-leader__photo img {
+    min-height: 300px;
   }
 }

@@ -1,63 +1,104 @@
 ---
-layout: page
-title: "团队介绍"
+layout: splash
+title: "Research Team"
 permalink: /team/
+author_profile: false
 ---
 
-<div class="team-container">
-  <!-- 团队介绍部分 -->
-  <div class="team-header">
-    <div class="team-icon-section">
-      <img src="/images/team/icons/team-icon.ico" alt="团队图标" class="team-icon">
-    </div>
-    <div class="team-intro">
-      <h2>我们的团队</h2>
-      <p class="team-description">
-        我们是一支充满激情的研究团队，致力于推动科技创新和学术发展。
-        团队成员来自不同背景，共同致力于前沿技术研究和应用开发。
-        我们秉持开放、协作、创新的理念，欢迎有志之士加入我们。
+{% assign member_count = site.data.team.members | size %}
+
+<div class="team-page">
+  <section class="team-intro" aria-labelledby="team-title">
+    <div class="team-intro__copy">
+      <p class="team-eyebrow">Research Team · 研究团队</p>
+      <h1 id="team-title">植物感知与<br><span>智能农业决策</span></h1>
+      <p class="team-intro__lead">
+        我们围绕植物表型、高光谱与多源传感、机器学习和精准农业开展研究，
+        致力于把作物与田间信号转化为更准确、更可执行的管理决策。
       </p>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <!-- 团队负责人部分 -->
-  <div class="leader-section">
-    <div class="leader-avatar">
-      <img src="{{ site.data.team.leader.avatar }}" alt="{{ site.data.team.leader.name }}" class="avatar-img">
-    </div>
-    <div class="leader-info">
-      <h2>{{ site.data.team.leader.name }}</h2>
-      <p class="position">{{ site.data.team.leader.position }}</p>
-      <p class="email">
-        <a href="mailto:{{ site.data.team.leader.email }}">{{ site.data.team.leader.email }}</a>
-      </p>
-      <p class="bio">{{ site.data.team.leader.bio }}</p>
-    </div>
-  </div>
-
-  <div class="divider"></div>
-
-  <!-- 团队成员部分 -->
-  <div class="members-section">
-    <h2>团队成员</h2>
-    <div class="members-grid">
-      {% for member in site.data.team.members %}
-      <div class="member-card">
-        <div class="member-avatar">
-          <img src="{{ member.avatar }}" alt="{{ member.name }}" class="avatar-img">
+      <div class="team-overview" aria-label="团队概览">
+        <div class="team-overview__item">
+          <strong>1</strong>
+          <span>团队负责人</span>
         </div>
-        <div class="member-info">
-          <h3>{{ member.name }}</h3>
-          <p class="position">{{ member.position }}</p>
-          <p class="email">
-            <a href="mailto:{{ member.email }}">{{ member.email }}</a>
-          </p>
-          <p class="bio">{{ member.bio }}</p>
+        <div class="team-overview__item">
+          <strong>{{ member_count }}</strong>
+          <span>在读硕士生</span>
+        </div>
+        <div class="team-overview__item">
+          <strong>2024–2026</strong>
+          <span>成员年级</span>
         </div>
       </div>
+    </div>
+
+    <div class="team-intro__visual" aria-hidden="true">
+      <div class="team-orbit team-orbit--outer"></div>
+      <div class="team-orbit team-orbit--inner"></div>
+      <div class="team-visual__core">
+        <i class="fas fa-seedling"></i>
+      </div>
+      <span class="team-visual__tag">FIELD · SIGNAL · DECISION</span>
+    </div>
+  </section>
+
+  <section class="team-block" aria-labelledby="leader-title">
+    <div class="team-section-heading">
+      <div>
+        <p class="team-kicker">Team leader</p>
+        <h2 id="leader-title">团队负责人</h2>
+      </div>
+      <span class="team-section-heading__aside">Associate Professor</span>
+    </div>
+
+    <article class="team-leader">
+      <div class="team-leader__photo">
+        <img src="{{ site.data.team.leader.avatar }}" alt="{{ site.data.team.leader.name }}">
+        <span>Team leader</span>
+      </div>
+      <div class="team-leader__content">
+        <p class="team-leader__title">{{ site.data.team.leader.position }}</p>
+        <h3>{{ site.data.team.leader.name }} <small>{{ site.data.team.leader.name_en }}</small></h3>
+        <p class="team-leader__department">{{ site.data.team.leader.department }}</p>
+        <p class="team-leader__bio">{{ site.data.team.leader.bio }}</p>
+        <div class="team-leader__links">
+          <a href="mailto:{{ site.data.team.leader.email }}"><i class="fas fa-envelope" aria-hidden="true"></i> {{ site.data.team.leader.email }}</a>
+          <a href="{{ '/' | relative_url }}">个人主页 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="team-block" aria-labelledby="members-title">
+    <div class="team-section-heading">
+      <div>
+        <p class="team-kicker">Current members</p>
+        <h2 id="members-title">团队成员</h2>
+      </div>
+      <span class="team-section-heading__aside">{{ member_count }} graduate researchers</span>
+    </div>
+
+    <div class="team-members-grid">
+      {% for member in site.data.team.members %}
+        <article class="team-member-card">
+          <div class="team-member-card__top">
+            <div class="team-member-avatar" aria-hidden="true">{{ member.initials }}</div>
+            <span class="team-cohort">{{ member.year }}级</span>
+          </div>
+          <h3>{{ member.name }}</h3>
+          <p>{{ member.position }}</p>
+          <span class="team-member-status">在读</span>
+        </article>
       {% endfor %}
     </div>
-  </div>
+  </section>
+
+  <section class="team-contact" aria-labelledby="team-contact-title">
+    <div>
+      <p class="team-kicker">Join the conversation</p>
+      <h2 id="team-contact-title">欢迎交流与合作</h2>
+      <p>如果你对植物感知、农业人工智能或精准农业研究感兴趣，欢迎联系我们。</p>
+    </div>
+    <a class="team-contact__button" href="mailto:{{ site.data.team.leader.email }}">联系团队</a>
+  </section>
 </div>
