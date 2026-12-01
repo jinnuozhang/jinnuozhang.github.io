@@ -83,7 +83,7 @@ redirect_from:
       </article>
       <article class="research-card">
         <span class="research-card__number">02</span>
-        <div class="research-card__icon"><i class="fas fa-wave-square" aria-hidden="true"></i></div>
+        <div class="research-card__icon"><i class="fas fa-chart-area" aria-hidden="true"></i></div>
         <h3>Spatial-spectral sensing</h3>
         <p>Hyperspectral, multispectral, terahertz, and spatial imaging for rapid, non-destructive assessment.</p>
         <a href="/publications/">Related papers <span aria-hidden="true">→</span></a>
